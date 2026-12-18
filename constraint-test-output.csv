@@ -1,0 +1,2 @@
+sample_id,timestamp,sensor,value,threshold,status,simulated_status
+S001,2026-12-18 10:00:00,temperature,35,40,open,NORMAL

@@ -1,0 +1,4 @@
+test_case,input_file,expected_result,observed_result,evidence,result
+Normal Test,practice-data.csv,24 records processed,24 records processed,simulated-output.csv,PASS
+Empty Test,emty-input.csv,0 records processed without crash,0 records processed without crash,empty-input-test screenshot,PASS
+Invalid Input Test,constraint-violation-input.csv,1 valid and 1 rejected,1 valid and 1 rejected,constraint-test-output.csv,PASS
